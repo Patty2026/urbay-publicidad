@@ -427,8 +427,6 @@ clientLogoSources.forEach((originalImg) => {
   label.textContent = 'Logotipo a color';
   const title = document.createElement('h3');
   title.textContent = brandName;
-  const description = document.createElement('span');
-  description.textContent = 'Identidad de marca presentada con sus colores y proporciones originales.';
   const quote = document.createElement('button');
   quote.className = 'portfolio-quote';
   quote.type = 'button';
@@ -440,7 +438,7 @@ clientLogoSources.forEach((originalImg) => {
   arrow.setAttribute('aria-hidden', 'true');
   arrow.textContent = '↗';
   quote.append(arrow);
-  body.append(label, title, description, quote);
+  body.append(label, title, quote);
   card.append(media, body);
   colorLogoCards.push(card);
 });
