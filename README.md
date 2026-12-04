@@ -8,7 +8,7 @@ Sitio web oficial de **Urbay Publicidad**, desarrollado con HTML, CSS y JavaScri
 - Paleta oficial: azul `#0D1C6B`, naranja `#E14F0B`, azul claro `#0E9BD9` y blanco.
 - Secciones de Inicio, Nosotros, Catálogo de Servicios, Clientes, Cotizaciones y Contacto.
 - Carrusel automático y táctil con once servicios.
-- Portafolio filtrable por once categorías, con treinta y dos proyectos y visor ampliado.
+- Portafolio filtrable por once categorías, con treinta y seis proyectos y visor ampliado.
 - Sección «Nuestros clientes» con 30 logotipos originales (10 por fila) en tres banners de movimiento infinito alternado. Las imágenes mantienen su transparencia y proporciones; solo se muestran en escala de grises mediante CSS.
 - Inicio de pantalla completa con una fachada moderna de Urbay, logotipo integrado y contenido legible sobre la imagen.
 - Pestañas interactivas para Misión, Visión y Valores.
