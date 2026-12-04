@@ -474,10 +474,7 @@ const catalogConfig = {
       { id: 'all', label: 'Todos los trabajos' },
       { id: 'logos', label: 'Creación de logotipos', projects: [] },
       { id: 'menus', label: 'Menús y cartas', projects: ['Menú El Rinconcito', 'Menú Buen Desayuno', 'Menú Citro Gambas', 'Menú Mochis'] },
-      { id: 'imagen', label: 'Imagen publicitaria', projects: [] },
-      { id: 'identidad', label: 'Identidad visual', projects: [] },
-      { id: 'flyers', label: 'Flyers y promociones', projects: [] },
-      { id: 'editorial', label: 'Diseño editorial', projects: ['Menú El Rinconcito'] }
+      { id: 'imagen', label: 'Imagen publicitaria', projects: [] }
     ]
   },
   anuncios: {
