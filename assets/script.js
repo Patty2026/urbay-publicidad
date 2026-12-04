@@ -546,7 +546,7 @@ const catalogConfig = {
     service: 'Recorte de vinil',
     description: 'Rotulación limpia y durable para identificar, decorar o promocionar sobre distintas superficies.',
     subtopics: [
-      { id: 'cristales', label: 'Cristales y escaparates', projects: ['Aplicaciones en vinil'] },
+      { id: 'cristales', label: 'Cristales y escaparates', projects: ['Andreea Bazar', 'Punto Fresco', 'Ohashi'] },
       { id: 'vehiculos', label: 'Vehículos', projects: ['Rotulación de montacargas — Grupo Heyna', 'Rotulación de camión — Abarrotes del Centro', 'Rotulación de camioneta — Casa Vázquez'] },
       { id: 'muros', label: 'Muros y puertas', projects: ['Aplicaciones en vinil'] },
       { id: 'senaletica', label: 'Señalética en vinil', projects: ['Aplicaciones en vinil'] }
