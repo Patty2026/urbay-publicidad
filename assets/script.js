@@ -445,12 +445,10 @@ clientLogoSources.forEach((originalImg) => {
   colorLogoCards.push(card);
 });
 
-// Se colocan después de RT200 y antes de los demás tipos de trabajos.
-const graphicDesignAnchor = logoPortfolioGallery?.querySelector(
-  '[data-portfolio-category="diseno-grafico"]'
-);
-if (graphicDesignAnchor) {
-  graphicDesignAnchor.after(...colorLogoCards);
+// Los logotipos a color encabezan Diseño gráfico; RT200 ya no aparece en el catálogo.
+const firstPortfolioItem = logoPortfolioGallery?.querySelector('.portfolio-item');
+if (firstPortfolioItem) {
+  firstPortfolioItem.before(...colorLogoCards);
 } else {
   logoPortfolioGallery?.append(...colorLogoCards);
 }
@@ -474,10 +472,10 @@ const catalogConfig = {
     extraProjects: ['Menú El Rinconcito'],
     subtopics: [
       { id: 'all', label: 'Todos los trabajos' },
-      { id: 'logos', label: 'Creación de logotipos', projects: ['Identidad RT200'] },
+      { id: 'logos', label: 'Creación de logotipos', projects: [] },
       { id: 'menus', label: 'Menús y cartas', projects: ['Menú El Rinconcito'] },
       { id: 'imagen', label: 'Imagen publicitaria', projects: [] },
-      { id: 'identidad', label: 'Identidad visual', projects: ['Identidad RT200'] },
+      { id: 'identidad', label: 'Identidad visual', projects: [] },
       { id: 'flyers', label: 'Flyers y promociones', projects: [] },
       { id: 'editorial', label: 'Diseño editorial', projects: ['Menú El Rinconcito'] }
     ]
