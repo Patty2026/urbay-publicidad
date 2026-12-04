@@ -1586,6 +1586,50 @@ h1, h2, h3, p { margin-top: 0; }
   background: #626978;
 }
 
+/* Nader 88: tarjeta blanca con un recuadro gris y el logotipo original en blanco.
+   El archivo fuente tiene negro opaco; screen hace que el negro muestre el gris
+   sin alterar los píxeles de la imagen original. */
+.client-logo-card--nader {
+  isolation: isolate;
+  position: relative;
+  background: rgba(255, 255, 255, .96);
+  padding: 12px 16px;
+}
+.client-logo-card--nader::before {
+  content: "";
+  position: absolute;
+  inset: 12px 14px;
+  background: #797d86;
+  border-radius: 10px;
+}
+.client-logo-card--nader img {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  max-height: 90px;
+  filter: grayscale(100%);
+  opacity: 1;
+  mix-blend-mode: screen;
+}
+.client-logo-card--nader:hover img {
+  filter: grayscale(100%);
+  opacity: 1;
+}
+
+/* Novias Elegantes: fondo blanco y solo su silueta original en gris,
+   utilizando el canal alfa del archivo (sin fondo ni recortes). */
+.client-logo-card--novias {
+  background: rgba(255, 255, 255, .96);
+}
+.client-logo-card--novias img {
+  filter: grayscale(100%) brightness(0);
+  opacity: .57;
+}
+.client-logo-card--novias:hover img {
+  filter: grayscale(100%) brightness(0);
+  opacity: .72;
+}
+
 .clients-marquee-left .clients-marquee-track {
   animation: clients-scroll-left 56s linear infinite;
 }
