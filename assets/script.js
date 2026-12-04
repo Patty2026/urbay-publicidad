@@ -198,7 +198,7 @@ function requestPremiumScrollUpdate() {
   const scrollY = window.scrollY;
   const elapsed = Math.max(now - lastPremiumScrollTime, 16);
   const velocity = Math.abs(scrollY - lastPremiumScrollY) / elapsed;
-  const playbackRate = 1 + Math.min(1.25, velocity * .9);
+  const playbackRate = 1 + Math.min(.35, velocity * .24);
 
   setMarqueePlaybackRate(playbackRate);
   window.clearTimeout(marqueeResetTimer);

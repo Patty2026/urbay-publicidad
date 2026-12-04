@@ -1545,6 +1545,9 @@ h1, h2, h3, p { margin-top: 0; }
   transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
 }
 
+.client-logo-card--wide { flex-basis: clamp(235px, 24vw, 310px); }
+.client-logo-card.client-logo-card--wide img { max-width: 265px; }
+
 .client-logo-card span {
   color: var(--navy);
   font-size: clamp(.94rem, 1.35vw, 1.2rem);
@@ -1584,15 +1587,15 @@ h1, h2, h3, p { margin-top: 0; }
 }
 
 .clients-marquee-left .clients-marquee-track {
-  animation: clients-scroll-left 28s linear infinite;
+  animation: clients-scroll-left 56s linear infinite;
 }
 
 .clients-marquee-right .clients-marquee-track {
-  animation: clients-scroll-right 31s linear infinite;
+  animation: clients-scroll-right 62s linear infinite;
 }
 
 .clients-marquee-slow .clients-marquee-track {
-  animation-duration: 36s;
+  animation-duration: 72s;
 }
 
 .clients-marquee:hover .clients-marquee-track {
@@ -2142,9 +2145,10 @@ a.contact-item:focus-visible { transform: translateX(5px); border-color: rgba(14
   .clients-marquee { mask-image: linear-gradient(90deg, transparent 0, #000 3%, #000 97%, transparent 100%); }
   .clients-logo-group { min-width: max-content; padding-inline: .45rem; gap: .7rem; }
   .client-logo-card { flex-basis: 170px; height: 92px; border-radius: 18px; }
-  .clients-marquee-left .clients-marquee-track { animation-duration: 24s; }
-  .clients-marquee-right .clients-marquee-track { animation-duration: 27s; }
-  .clients-marquee-slow .clients-marquee-track { animation-duration: 31s; }
+  .client-logo-card--wide { flex-basis: 225px; }
+  .clients-marquee-left .clients-marquee-track { animation-duration: 49s; }
+  .clients-marquee-right .clients-marquee-track { animation-duration: 55s; }
+  .clients-marquee-slow .clients-marquee-track { animation-duration: 64s; }
 
   .nav-shell,
   .section-shell,
