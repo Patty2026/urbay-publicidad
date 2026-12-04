@@ -1555,13 +1555,15 @@ h1, h2, h3, p { margin-top: 0; }
 }
 
 .client-logo-card img {
+  display: block;
   width: 100%;
   height: 100%;
-  max-width: 165px;
-  max-height: 68px;
+  max-width: 195px;
+  max-height: 82px;
   object-fit: contain;
-  filter: saturate(.92);
-  transition: transform .3s ease, filter .3s ease;
+  filter: grayscale(100%) contrast(.88);
+  opacity: .78;
+  transition: transform .3s ease, opacity .3s ease;
 }
 
 .client-logo-card:hover {
@@ -1571,8 +1573,14 @@ h1, h2, h3, p { margin-top: 0; }
 }
 
 .client-logo-card:hover img {
-  transform: scale(1.04);
-  filter: saturate(1.08);
+  transform: scale(1.015);
+  filter: grayscale(100%) contrast(.88);
+  opacity: .88;
+}
+
+/* Los logotipos blancos utilizan una tarjeta gris neutra para conservar su legibilidad. */
+.client-logo-card--inverse {
+  background: #626978;
 }
 
 .clients-marquee-left .clients-marquee-track {
