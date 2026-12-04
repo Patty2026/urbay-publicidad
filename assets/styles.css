@@ -1471,6 +1471,24 @@ h1, h2, h3, p { margin-top: 0; }
 .portfolio-item--wall .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
 .portfolio-item--wall .portfolio-quote { margin-top: auto; }
 
+/* Recorte de vinil / Otros usos: variedad de aplicaciones ilustradas sin texto descriptivo. */
+.portfolio-item--other-use .portfolio-media {
+  aspect-ratio: 4 / 3;
+  background: #f4f6fb;
+}
+.portfolio-item--other-use-portrait .portfolio-media { aspect-ratio: 3 / 4; }
+.portfolio-item--other-use .portfolio-media::after { content: none; }
+.portfolio-item--other-use .portfolio-media img[data-fit="contain"] {
+  display: block;
+  padding: 0;
+  object-fit: contain;
+  filter: none;
+}
+.portfolio-item--other-use:hover .portfolio-media img { transform: none; }
+.portfolio-item--other-use .portfolio-item-body { gap: .6rem; }
+.portfolio-item--other-use .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
+.portfolio-item--other-use .portfolio-quote { margin-top: auto; }
+
 /* Recorte de vinil / Cristales y escaparates: fotos ilustrativas completas. */
 .portfolio-item--glass .portfolio-media {
   aspect-ratio: 3 / 4;
