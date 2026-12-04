@@ -471,7 +471,6 @@ const catalogConfig = {
     description: 'Identidad y piezas visuales pensadas para comunicar tu marca con claridad, personalidad y coherencia.',
     extraProjects: ['Menú El Rinconcito'],
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'logos', label: 'Creación de logotipos', projects: [] },
       { id: 'menus', label: 'Menús y cartas', projects: ['Menú El Rinconcito', 'Menú Buen Desayuno', 'Menú Citro Gambas', 'Menú Mochis'] },
       { id: 'imagen', label: 'Imagen publicitaria', projects: ['Móvil Express — Publicidad integral', 'Cell Shop — Publicidad integral', 'Abarrotes Los Arcos — Publicidad integral'] }
@@ -482,7 +481,6 @@ const catalogConfig = {
     service: 'Anuncios luminosos',
     description: 'Anuncios fabricados para destacar tu negocio de día y mantener su presencia durante la noche.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'acrilico-led', label: 'Acrílico con LED', projects: ['Jr Dental'] },
       { id: 'backlight', label: 'Cajas de luz y backlight', projects: ['Cell Shop', 'Delmar Deportes', 'Florería D’Lirios Mtz.', 'Panificadora D’Panchos', 'Citrojugo', 'Mascovet Plus'] },
       { id: 'banderas', label: 'Banderas doble vista', projects: ['Yaki Martínez', 'Salud Integral — Dra. María José Córdova Huesca', 'Minisúper Los Arcos — Corona Extra', 'Cecy CrossFit', 'Foto Estudio Omar Pescina'] },
@@ -494,7 +492,6 @@ const catalogConfig = {
     service: 'Letras 3D',
     description: 'Volumen, materiales e iluminación combinados para crear rótulos con presencia profesional.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'pvc-vinil', label: 'PVC y vinil', projects: ['El Buen Pan', 'Citrojugo', 'Comfru&ver'] },
       { id: 'acrilico-luz', label: 'Acrílico con iluminación', projects: ['Chuchulucos', 'La Catrina'] },
       { id: 'retroiluminadas', label: 'Retroiluminadas', projects: ['Black Rose Gym'] },
@@ -507,7 +504,6 @@ const catalogConfig = {
     service: 'Acrílicos y neón',
     description: 'Piezas modernas en acrílico, neón flex y corte especializado para interiores, exhibición y reconocimiento.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'neon', label: 'Neón flex', projects: ['Helado', 'Bushers', 'Encanto', 'Suspiros'] },
       { id: 'logos-2d', label: 'Logotipos 2D', projects: ['Encanto', 'Suspiros'] },
       { id: 'exhibidores', label: 'Exhibidores y códigos QR', projects: ['Códigos QR San Carlos'] },
@@ -519,7 +515,6 @@ const catalogConfig = {
     service: 'Señalética',
     description: 'Sistemas visuales para orientar, informar y reforzar la identidad de cada espacio.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'informativa', label: 'Informativa', projects: ['Señalética Estancia de Tita'] },
       { id: 'direccional', label: 'Direccional', projects: [] },
       { id: 'preventiva', label: 'Preventiva y seguridad', projects: [] },
@@ -531,7 +526,6 @@ const catalogConfig = {
     service: 'Lonas y toldos',
     description: 'Soluciones de gran formato para promociones, eventos, fachadas y protección exterior.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'publicitarias', label: 'Lonas publicitarias', projects: ['Copa Beto Melgarejo 2026'] },
       { id: 'eventos', label: 'Eventos y promociones', projects: ['Copa Beto Melgarejo 2026'] },
       { id: 'fachadas', label: 'Fachadas', projects: [] },
@@ -543,7 +537,6 @@ const catalogConfig = {
     service: 'Papelería',
     description: 'Piezas impresas que mantienen una imagen profesional y coherente en cada contacto con tus clientes.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'tarjetas', label: 'Tarjetas de presentación', projects: [] },
       { id: 'volantes', label: 'Volantes', projects: [] },
       { id: 'etiquetas', label: 'Etiquetas', projects: [] },
@@ -556,7 +549,6 @@ const catalogConfig = {
     service: 'Recorte de vinil',
     description: 'Rotulación limpia y durable para identificar, decorar o promocionar sobre distintas superficies.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'cristales', label: 'Cristales y escaparates', projects: ['Aplicaciones en vinil'] },
       { id: 'vehiculos', label: 'Vehículos', projects: ['Aplicaciones en vinil'] },
       { id: 'muros', label: 'Muros y puertas', projects: ['Aplicaciones en vinil'] },
@@ -568,7 +560,6 @@ const catalogConfig = {
     service: 'Souvenirs',
     description: 'Artículos personalizados para promocionar tu marca, celebrar eventos o crear recuerdos especiales.',
     subtopics: [
-      { id: 'all', label: 'Todos los trabajos' },
       { id: 'textiles', label: 'Playeras y mandiles', projects: ['Souvenirs Alma de Zorro'] },
       { id: 'gorras', label: 'Gorras', projects: ['Souvenirs Alma de Zorro'] },
       { id: 'tazas', label: 'Tazas y termos', projects: ['Souvenirs Alma de Zorro'] },
@@ -580,7 +571,6 @@ const catalogConfig = {
     service: 'Productos corporativos',
     description: 'Soluciones personalizadas para empresas, negocios e instituciones que buscan reforzar su imagen y presentación profesional.',
     subtopics: [
-      { id: 'all', label: 'Todos los productos' },
       { id: 'banners', label: 'Banners', projects: ['Productos corporativos Urbay'] },
       { id: 'sellos', label: 'Sellos', projects: ['Productos corporativos Urbay'] },
       { id: 'grabado', label: 'Grabado láser', projects: ['Productos corporativos Urbay'] },
@@ -593,7 +583,6 @@ const catalogConfig = {
     service: 'Impresión profesional',
     description: 'Soluciones de impresión para gran formato, rotulación y personalización de superficies y prendas.',
     subtopics: [
-      { id: 'all', label: 'Todos los productos' },
       { id: 'lonas', label: 'Lonas', projects: ['Impresión profesional Urbay'] },
       { id: 'vinil', label: 'Vinil', projects: ['Impresión profesional Urbay'] },
       { id: 'microperforado', label: 'Microperforado', projects: ['Impresión profesional Urbay'] },
@@ -609,6 +598,14 @@ function portfolioItemTitle(item) {
   return item.querySelector('h3')?.textContent.trim() || '';
 }
 
+// Un mismo criterio identifica qué trabajos pertenecen a cada subcategoría.
+function matchesCatalogSubtopic(item, subtopic) {
+  return !!subtopic && (
+    (subtopic.id === 'logos' && item.dataset.portfolioSubtopic === 'logos')
+    || subtopic.projects?.includes(portfolioItemTitle(item))
+  );
+}
+
 function itemsForCatalog(category) {
   const config = catalogConfig[category];
   return portfolioItems.filter((item) => (
@@ -616,18 +613,14 @@ function itemsForCatalog(category) {
   ));
 }
 
-function filterCatalog(subtopicId = 'all') {
+function filterCatalog(subtopicId) {
   const config = catalogConfig[activeCatalogCategory];
   const subtopic = config?.subtopics.find((entry) => entry.id === subtopicId) || config?.subtopics[0];
   const catalogItems = itemsForCatalog(activeCatalogCategory);
   let visibleItems = 0;
 
   portfolioItems.forEach((item) => {
-    const belongsToCatalog = catalogItems.includes(item);
-    const matchesSubtopic = subtopic?.id === 'all'
-      || (subtopic?.id === 'logos' && item.dataset.portfolioSubtopic === 'logos')
-      || subtopic?.projects?.includes(portfolioItemTitle(item));
-    const visible = belongsToCatalog && matchesSubtopic;
+    const visible = catalogItems.includes(item) && matchesCatalogSubtopic(item, subtopic);
     item.hidden = !visible;
     if (visible) {
       visibleItems += 1;
@@ -643,9 +636,7 @@ function filterCatalog(subtopicId = 'all') {
   });
 
   if (portfolioStatus) {
-    portfolioStatus.textContent = subtopic?.id === 'all'
-      ? `${visibleItems} ${visibleItems === 1 ? 'trabajo disponible' : 'trabajos disponibles'}`
-      : `${visibleItems} ${visibleItems === 1 ? 'trabajo' : 'trabajos'} en ${subtopic?.label || ''}`;
+    portfolioStatus.textContent = `${visibleItems} ${visibleItems === 1 ? 'trabajo' : 'trabajos'} en ${subtopic?.label || ''}`;
   }
   if (catalogEmpty) catalogEmpty.hidden = visibleItems > 0;
 }
@@ -659,7 +650,7 @@ function renderCatalogFilters(category) {
     const button = document.createElement('button');
     button.type = 'button';
     button.dataset.catalogSubtopic = subtopic.id;
-    button.setAttribute('aria-pressed', String(subtopic.id === 'all'));
+    button.setAttribute('aria-pressed', 'false');
     button.textContent = subtopic.label;
     button.addEventListener('click', () => filterCatalog(subtopic.id));
     catalogFilters.append(button);
@@ -678,7 +669,12 @@ function openCatalog(category) {
     button.dataset.service = config.service;
   });
   renderCatalogFilters(category);
-  filterCatalog('all');
+  // Iniciar en la primera subcategoría con trabajos para evitar filtros genéricos o vacíos.
+  const categoryItems = itemsForCatalog(category);
+  const initialSubtopic = config.subtopics.find((subtopic) =>
+    categoryItems.some((item) => matchesCatalogSubtopic(item, subtopic))
+  ) || config.subtopics[0];
+  filterCatalog(initialSubtopic?.id);
   if (typeof catalogDialog.showModal === 'function') catalogDialog.showModal();
   else catalogDialog.setAttribute('open', '');
   window.setTimeout(() => catalogClose?.focus(), 80);

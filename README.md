@@ -8,6 +8,7 @@ Sitio web oficial de **Urbay Publicidad**, desarrollado con HTML, CSS y JavaScri
 - Paleta oficial: azul `#0D1C6B`, naranja `#E14F0B`, azul claro `#0E9BD9` y blanco.
 - Secciones de Inicio, Nosotros, Catálogo de Servicios, Clientes, Cotizaciones y Contacto.
 - Carrusel automático y táctil con once servicios.
+- Catálogos organizados por subcategorías específicas, sin el filtro general «Todos los trabajos» o «Todos los productos»; al abrirse se selecciona la primera subcategoría con ejemplos disponibles.
 - Portafolio filtrable por once categorías, con 44 trabajos en el portafolio y una galería adicional de 30 logotipos a color en «Diseño gráfico → Creación de logotipos», todos con visor ampliado y opción de cotización. La subcategoría «Imagen publicitaria» incluye proyectos integrales de Móvil Express, Cell Shop y Abarrotes Los Arcos.
 - Sección «Nuestros clientes» con 30 logotipos originales (10 por fila) en tres banners de movimiento infinito alternado. Las imágenes mantienen su transparencia y proporciones; solo se muestran en escala de grises en ese carrusel mediante CSS. La galería de Diseño gráfico reutiliza los mismos 30 archivos originales a color, sin duplicarlos.
 - Inicio de pantalla completa con una fachada moderna de Urbay, logotipo integrado y contenido legible sobre la imagen.
