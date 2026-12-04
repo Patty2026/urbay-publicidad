@@ -538,8 +538,7 @@ const catalogConfig = {
       { id: 'tarjetas', label: 'Tarjetas de presentación', projects: [] },
       { id: 'volantes', label: 'Volantes', projects: [] },
       { id: 'etiquetas', label: 'Etiquetas', projects: [] },
-      { id: 'folders', label: 'Folders y membretados', projects: [] },
-      { id: 'menus', label: 'Menús y catálogos', projects: ['Menú El Rinconcito'] }
+      { id: 'folders', label: 'Folders y membretados', projects: [] }
     ]
   },
   vinil: {
