@@ -414,7 +414,7 @@ const catalogConfig = {
       { id: 'all', label: 'Todos los trabajos' },
       { id: 'acrilico-led', label: 'Acrílico con LED', projects: ['Jr Dental'] },
       { id: 'backlight', label: 'Cajas de luz y backlight', projects: ['Cell Shop', 'Delmar Deportes'] },
-      { id: 'banderas', label: 'Banderas doble vista', projects: ['Yaki Martínez'] },
+      { id: 'banderas', label: 'Banderas doble vista', projects: ['Yaki Martínez', 'Salud Integral — Dra. María José Córdova Huesca', 'Minisúper Los Arcos — Corona Extra', 'Cecy CrossFit', 'Foto Estudio Omar Pescina'] },
       { id: 'interiores', label: 'Letreros interiores', projects: ['Kairos Ultraimagen'] }
     ]
   },
