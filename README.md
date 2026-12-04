@@ -8,8 +8,8 @@ Sitio web oficial de **Urbay Publicidad**, desarrollado con HTML, CSS y JavaScri
 - Paleta oficial: azul `#0D1C6B`, naranja `#E14F0B`, azul claro `#0E9BD9` y blanco.
 - Secciones de Inicio, Nosotros, Catálogo de Servicios, Clientes, Cotizaciones y Contacto.
 - Carrusel automático y táctil con once servicios.
-- Portafolio filtrable por once categorías, con treinta y nueve proyectos y visor ampliado.
-- Sección «Nuestros clientes» con 30 logotipos originales (10 por fila) en tres banners de movimiento infinito alternado. Las imágenes mantienen su transparencia y proporciones; solo se muestran en escala de grises mediante CSS.
+- Portafolio filtrable por once categorías, con 39 trabajos previos y una galería adicional de 30 logotipos a color en «Diseño gráfico → Creación de logotipos», todos con visor ampliado y opción de cotización.
+- Sección «Nuestros clientes» con 30 logotipos originales (10 por fila) en tres banners de movimiento infinito alternado. Las imágenes mantienen su transparencia y proporciones; solo se muestran en escala de grises en ese carrusel mediante CSS. La galería de Diseño gráfico reutiliza los mismos 30 archivos originales a color, sin duplicarlos.
 - Inicio de pantalla completa con una fachada moderna de Urbay, logotipo integrado y contenido legible sobre la imagen.
 - Pestañas interactivas para Misión, Visión y Valores.
 - Asistente emergente con preguntas frecuentes.
@@ -47,6 +47,7 @@ assets/
   service-print.jpg
   service-brand.jpg
   portfolio-*.webp
+  clientes/              # 30 marcas reutilizadas en ambas galerías
 ```
 
 El archivo `CNAME` contiene el dominio `urbaypublicidad.com`. **No debe borrarse ni modificarse**, porque GitHub Pages lo usa para servir el sitio con el dominio propio.

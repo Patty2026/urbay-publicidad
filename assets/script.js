@@ -379,6 +379,82 @@ if (serviceTrack && serviceSlides.length) {
   restartCarousel();
 }
 
+// Los 30 logotipos se reutilizan desde las tres filas originales de Clientes.
+// Solo el carrusel aplica escala de grises; esta galería usa los colores originales.
+// El mismo archivo de imagen sirve para ambos apartados, sin copias ni distorsión.
+const logoPortfolioGallery = document.querySelector('#portfolio-gallery');
+const clientLogoSources = [...document.querySelectorAll(
+  '.clients-logo-group:not([aria-hidden="true"]) .client-logo-card img'
+)];
+const seenLogoSources = new Set();
+const colorLogoCards = [];
+
+clientLogoSources.forEach((originalImg) => {
+  const sourcePath = originalImg.getAttribute('src');
+  if (!sourcePath || seenLogoSources.has(sourcePath)) return;
+  seenLogoSources.add(sourcePath);
+
+  const brandName = originalImg.alt.trim() || 'Marca del portafolio';
+  const card = document.createElement('article');
+  card.className = 'portfolio-item portfolio-item--logo';
+  card.dataset.portfolioCategory = 'diseno-grafico';
+  card.dataset.portfolioSubtopic = 'logos';
+  card.hidden = true;
+
+  // Algunos logotipos son blancos sobre transparencia: se contrastan con fondo,
+  // sin cambiar los píxeles, colores ni proporciones del archivo original.
+  if (sourcePath.includes('25-novias-elegantes')) {
+    card.classList.add('portfolio-item--logo-light');
+  }
+
+  const media = document.createElement('div');
+  media.className = 'portfolio-media';
+  const img = document.createElement('img');
+  img.src = sourcePath;
+  img.alt = `Logotipo original de ${brandName} a color`;
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  img.dataset.fit = 'contain';
+  if (originalImg.hasAttribute('width')) img.width = originalImg.width;
+  if (originalImg.hasAttribute('height')) img.height = originalImg.height;
+  const number = document.createElement('span');
+  number.textContent = String(colorLogoCards.length + 1).padStart(2, '0');
+  media.append(img, number);
+
+  const body = document.createElement('div');
+  body.className = 'portfolio-item-body';
+  const label = document.createElement('p');
+  label.textContent = 'Logotipo a color';
+  const title = document.createElement('h3');
+  title.textContent = brandName;
+  const description = document.createElement('span');
+  description.textContent = 'Identidad de marca presentada con sus colores y proporciones originales.';
+  const quote = document.createElement('button');
+  quote.className = 'portfolio-quote';
+  quote.type = 'button';
+  quote.dataset.openAssistant = '';
+  quote.dataset.chatView = 'quote';
+  quote.dataset.service = 'Diseño gráfico';
+  quote.textContent = 'Cotizar diseño de logotipo';
+  const arrow = document.createElement('b');
+  arrow.setAttribute('aria-hidden', 'true');
+  arrow.textContent = '↗';
+  quote.append(arrow);
+  body.append(label, title, description, quote);
+  card.append(media, body);
+  colorLogoCards.push(card);
+});
+
+// Se colocan después de RT200 y antes de los demás tipos de trabajos.
+const graphicDesignAnchor = logoPortfolioGallery?.querySelector(
+  '[data-portfolio-category="diseno-grafico"]'
+);
+if (graphicDesignAnchor) {
+  graphicDesignAnchor.after(...colorLogoCards);
+} else {
+  logoPortfolioGallery?.append(...colorLogoCards);
+}
+
 // Catálogos integrados en cada servicio
 const portfolioItems = [...document.querySelectorAll('[data-portfolio-category]')];
 const portfolioStatus = document.querySelector('#portfolio-status');
@@ -553,7 +629,9 @@ function filterCatalog(subtopicId = 'all') {
 
   portfolioItems.forEach((item) => {
     const belongsToCatalog = catalogItems.includes(item);
-    const matchesSubtopic = subtopic?.id === 'all' || subtopic?.projects?.includes(portfolioItemTitle(item));
+    const matchesSubtopic = subtopic?.id === 'all'
+      || (subtopic?.id === 'logos' && item.dataset.portfolioSubtopic === 'logos')
+      || subtopic?.projects?.includes(portfolioItemTitle(item));
     const visible = belongsToCatalog && matchesSubtopic;
     item.hidden = !visible;
     if (visible) {
