@@ -474,7 +474,7 @@ const catalogConfig = {
       { id: 'all', label: 'Todos los trabajos' },
       { id: 'logos', label: 'Creación de logotipos', projects: [] },
       { id: 'menus', label: 'Menús y cartas', projects: ['Menú El Rinconcito', 'Menú Buen Desayuno', 'Menú Citro Gambas', 'Menú Mochis'] },
-      { id: 'imagen', label: 'Imagen publicitaria', projects: [] }
+      { id: 'imagen', label: 'Imagen publicitaria', projects: ['Móvil Express — Publicidad integral', 'Cell Shop — Publicidad integral', 'Abarrotes Los Arcos — Publicidad integral'] }
     ]
   },
   anuncios: {
