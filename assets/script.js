@@ -548,7 +548,7 @@ const catalogConfig = {
     subtopics: [
       { id: 'cristales', label: 'Cristales y escaparates', projects: ['Andreea Bazar', 'Punto Fresco', 'Ohashi'] },
       { id: 'vehiculos', label: 'Vehículos', projects: ['Rotulación de montacargas — Grupo Heyna', 'Rotulación de camión — Abarrotes del Centro', 'Rotulación de camioneta — Casa Vázquez'] },
-      { id: 'muros', label: 'Muros y puertas', projects: ['Aplicaciones en vinil'] },
+      { id: 'muros', label: 'Muros y puertas', projects: ['Rotulación de puerta WC — Mujeres', 'Rotulación de puerta WC — Hombres', 'Rotulación de muro — Boneless', 'Rotulación de muro — ACDelco', 'Rotulación de muro — Servicios para celulares', 'Rotulación de muro — Accesorios y recargas', 'Vinil decorativo — Marcas deportivas', 'Rotulación interior — Delmar Deportes'] },
       { id: 'senaletica', label: 'Señalética en vinil', projects: ['Aplicaciones en vinil'] }
     ]
   },
