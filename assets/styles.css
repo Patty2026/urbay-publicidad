@@ -1432,6 +1432,27 @@ h1, h2, h3, p { margin-top: 0; }
   object-fit: contain;
   background: #f4f6fb;
 }
+
+/* Recorte de vinil / Vehículos: fichas fotográficas sin texto descriptivo. */
+.portfolio-item--vehicle .portfolio-media {
+  aspect-ratio: 3 / 4;
+  background: #f4f6fb;
+}
+.portfolio-item--vehicle .portfolio-media::after { content: none; }
+.portfolio-item--vehicle .portfolio-media img[data-fit="contain"] {
+  display: block;
+  padding: 0;
+  object-fit: contain;
+  filter: none;
+}
+.portfolio-item--vehicle:hover .portfolio-media img { transform: none; }
+.portfolio-item--vehicle .portfolio-item-body { gap: .6rem; }
+.portfolio-item--vehicle .portfolio-item-body h3 {
+  font-size: 1.08rem;
+  margin: 0;
+}
+.portfolio-item--vehicle .portfolio-quote { margin-top: auto; }
+
 .portfolio-quote {
   width: 100%;
   min-height: 44px;
