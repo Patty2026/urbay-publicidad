@@ -51,7 +51,8 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 82px;
+  scroll-padding-top: 83px;
+  scroll-snap-type: y mandatory;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -112,6 +113,15 @@ h1, h2, h3, p { margin-top: 0; }
 .footer-shell {
   width: min(1180px, calc(100% - 40px));
   margin-inline: auto;
+}
+
+/* ---------- Pausas naturales de navegación vertical ---------- */
+/* Las secciones altas conservan su desplazamiento interno; cada inicio
+   actúa como parada al pasar de una sección a otra. */
+main > section,
+.site-footer {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
 
 /* ---------- Transiciones entre secciones ---------- */
@@ -2235,6 +2245,7 @@ a.contact-item:focus-visible { transform: translateX(5px); border-color: rgba(14
 
 /* ---------- Adaptación a pantallas pequeñas ---------- */
 @media (max-width: 1020px) {
+  html { scroll-padding-top: 75px; }
   .nav-shell { min-height: 74px; }
   .brand img { width: 145px; height: 54px; }
   .menu-toggle { display: block; }
@@ -2444,6 +2455,6 @@ a.contact-item:focus-visible { transform: translateX(5px); border-color: rgba(14
   .contact-list { opacity: 1 !important; filter: none !important; transform: none !important; clip-path: none !important; }
   .scroll-progress-bar { transition: none; }
 
-  html { scroll-behavior: auto; }
+  html { scroll-behavior: auto; scroll-snap-type: none; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
