@@ -524,10 +524,10 @@ const catalogConfig = {
     service: 'Lonas y toldos',
     description: 'Soluciones de gran formato para promociones, eventos, fachadas y protección exterior.',
     subtopics: [
-      { id: 'publicitarias', label: 'Lonas publicitarias', projects: ['Copa Beto Melgarejo 2026'] },
-      { id: 'eventos', label: 'Eventos y promociones', projects: ['Copa Beto Melgarejo 2026'] },
-      { id: 'fachadas', label: 'Fachadas', projects: [] },
-      { id: 'toldos', label: 'Toldos', projects: [] }
+      { id: 'publicitarias', label: 'Lonas publicitarias', projects: ["Lona publicitaria — MegaRecargas","Lonas publicitarias — Son Llantas"] },
+      { id: 'eventos', label: 'Eventos y promociones', projects: ["Copa Beto Melgarejo 2026","Lona promocional — Son Llantas (18 meses)"] },
+      { id: 'fachadas', label: 'Fachadas', projects: ["Lona para fachada — Mechas y Mechas","Lona para fachada — Riko-Suave","Lona y toldo — Chanclitas"] },
+      { id: 'toldos', label: 'Toldos', projects: ["Lona y toldo — Chanclitas","Toldos — Panificadora Martínez","Toldos — Coca-Cola y Tecate","Toldo — St Vincent Café Bar","Toldo — Naturia","Toldo — El Jalisciense"] }
     ]
   },
   papeleria: {

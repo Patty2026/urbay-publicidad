@@ -1499,6 +1499,24 @@ main > section,
 .portfolio-item--signage .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
 .portfolio-item--signage .portfolio-quote { margin-top: auto; }
 
+/* Lonas y toldos: fotos completas con títulos y cotización. */
+.portfolio-item--banner .portfolio-media {
+  aspect-ratio: 4 / 3;
+  background: #f4f6fb;
+}
+.portfolio-item--banner-portrait .portfolio-media { aspect-ratio: 3 / 4; }
+.portfolio-item--banner .portfolio-media::after { content: none; }
+.portfolio-item--banner .portfolio-media img[data-fit="contain"] {
+  display: block;
+  padding: 0;
+  object-fit: contain;
+  filter: none;
+}
+.portfolio-item--banner:hover .portfolio-media img { transform: none; }
+.portfolio-item--banner .portfolio-item-body { gap: .6rem; }
+.portfolio-item--banner .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
+.portfolio-item--banner .portfolio-quote { margin-top: auto; }
+
 /* Recorte de vinil / Otros usos: variedad de aplicaciones ilustradas sin texto descriptivo. */
 .portfolio-item--other-use .portfolio-media {
   aspect-ratio: 4 / 3;
