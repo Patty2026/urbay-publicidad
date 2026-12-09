@@ -1481,6 +1481,24 @@ main > section,
 .portfolio-item--wall .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
 .portfolio-item--wall .portfolio-quote { margin-top: auto; }
 
+/* Señalética: fotos completas con títulos y cotización. */
+.portfolio-item--signage .portfolio-media {
+  aspect-ratio: 4 / 3;
+  background: #f4f6fb;
+}
+.portfolio-item--signage-portrait .portfolio-media { aspect-ratio: 3 / 4; }
+.portfolio-item--signage .portfolio-media::after { content: none; }
+.portfolio-item--signage .portfolio-media img[data-fit="contain"] {
+  display: block;
+  padding: 0;
+  object-fit: contain;
+  filter: none;
+}
+.portfolio-item--signage:hover .portfolio-media img { transform: none; }
+.portfolio-item--signage .portfolio-item-body { gap: .6rem; }
+.portfolio-item--signage .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
+.portfolio-item--signage .portfolio-quote { margin-top: auto; }
+
 /* Recorte de vinil / Otros usos: variedad de aplicaciones ilustradas sin texto descriptivo. */
 .portfolio-item--other-use .portfolio-media {
   aspect-ratio: 4 / 3;

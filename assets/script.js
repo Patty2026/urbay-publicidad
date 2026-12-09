@@ -513,10 +513,10 @@ const catalogConfig = {
     service: 'Señalética',
     description: 'Sistemas visuales para orientar, informar y reforzar la identidad de cada espacio.',
     subtopics: [
-      { id: 'informativa', label: 'Informativa', projects: ['Señalética Estancia de Tita'] },
-      { id: 'direccional', label: 'Direccional', projects: [] },
-      { id: 'preventiva', label: 'Preventiva y seguridad', projects: [] },
-      { id: 'personalizada', label: 'Señalética personalizada', projects: ['Señalética Estancia de Tita'] }
+      { id: 'informativa', label: 'Informativa', projects: ['Reglamento del gimnasio — Black Rose', 'Directorio de servicios odontológicos'] },
+      { id: 'direccional', label: 'Direccional', projects: ['Dirección a sanitarios (WC)', 'Plano de ruta de evacuación'] },
+      { id: 'preventiva', label: 'Preventiva y seguridad', projects: ['Directorio de emergencias y seguridad — Jafrut', 'Señales de prohibición e higiene — La Espiga'] },
+      { id: 'personalizada', label: 'Señalética personalizada', projects: ['Identificación industrial — Las Vegas Premium Limes'] }
     ]
   },
   'lonas-toldos': {
