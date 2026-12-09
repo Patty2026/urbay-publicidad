@@ -2494,3 +2494,13 @@ a.contact-item:focus-visible { transform: translateX(5px); border-color: rgba(14
   html { scroll-behavior: auto; scroll-snap-type: none; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Souvenirs: fotografías completas y títulos concisos. */
+.portfolio-item--souvenir .portfolio-media { aspect-ratio: 4/3; background: #f4f6fb; }
+.portfolio-item--souvenir-portrait .portfolio-media { aspect-ratio: 3/4; }
+.portfolio-item--souvenir .portfolio-media::after { content: none; }
+.portfolio-item--souvenir .portfolio-media img[data-fit="contain"] { display: block; padding: 0; object-fit: contain; filter: none; }
+.portfolio-item--souvenir:hover .portfolio-media img { transform: none; }
+.portfolio-item--souvenir .portfolio-item-body { gap: .6rem; }
+.portfolio-item--souvenir .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
+.portfolio-item--souvenir .portfolio-quote { margin-top: auto; }

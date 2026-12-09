@@ -557,10 +557,10 @@ const catalogConfig = {
     service: 'Souvenirs',
     description: 'Artículos personalizados para promocionar tu marca, celebrar eventos o crear recuerdos especiales.',
     subtopics: [
-      { id: 'textiles', label: 'Playeras y mandiles', projects: ['Souvenirs Alma de Zorro'] },
-      { id: 'gorras', label: 'Gorras', projects: ['Souvenirs Alma de Zorro'] },
-      { id: 'tazas', label: 'Tazas y termos', projects: ['Souvenirs Alma de Zorro'] },
-      { id: 'promocionales', label: 'Llaveros y promocionales', projects: ['Souvenirs Alma de Zorro'] }
+      { id: 'textiles', label: 'Playeras y mandiles', projects: ["Gorras y mandiles — Carnicería Jero’s","Playera polo — Cell Shop","Camisa bordada — Mahindra","Playera polo — SNTE 56","Playera personalizada — Planilla Inclusión","Playera navideña personalizada","Uniforme personalizado — Depósito Mixto","Tazas y playera para cumpleaños — Ben 10","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro"] },
+      { id: 'gorras', label: 'Gorras', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Souvenirs Alma de Zorro"] },
+      { id: 'tazas', label: 'Tazas y termos', projects: ["Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Taza personalizada para mamá","Souvenirs Alma de Zorro"] },
+      { id: 'promocionales', label: 'Llaveros y promocionales', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro"] }
     ]
   },
   'productos-corporativos': {
