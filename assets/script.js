@@ -482,7 +482,8 @@ const catalogConfig = {
       { id: 'acrilico-led', label: 'Acrílico con LED', projects: ['Jr Dental'] },
       { id: 'backlight', label: 'Cajas de luz y backlight', projects: ['Cell Shop', 'Delmar Deportes', 'Florería D’Lirios Mtz.', 'Panificadora D’Panchos', 'Citrojugo', 'Mascovet Plus'] },
       { id: 'banderas', label: 'Banderas doble vista', projects: ['Yaki Martínez', 'Salud Integral — Dra. María José Córdova Huesca', 'Minisúper Los Arcos — Corona Extra', 'Cecy CrossFit', 'Foto Estudio Omar Pescina'] },
-      { id: 'interiores', label: 'Letreros interiores', projects: ['Kairos Ultraimagen', 'Villegas, Oliva & Herrera — Grupo Jurídico', 'Poder Judicial del Estado de Veracruz', 'Donas & Crepas Glotonas'] }
+      { id: 'interiores', label: 'Letreros interiores', projects: ['Kairos Ultraimagen', 'Villegas, Oliva & Herrera — Grupo Jurídico', 'Poder Judicial del Estado de Veracruz', 'Donas & Crepas Glotonas'] },
+      { id: 'exterior', label: 'Exteriores con estructura', projects: ["Llantera Rivas — Anuncio luminoso exterior"] }
     ]
   },
   'letras-3d': {
@@ -568,11 +569,12 @@ const catalogConfig = {
     service: 'Productos corporativos',
     description: 'Soluciones personalizadas para empresas, negocios e instituciones que buscan reforzar su imagen y presentación profesional.',
     subtopics: [
-      { id: 'banners', label: 'Banners', projects: ['Productos corporativos Urbay'] },
+      { id: 'banners', label: 'Banners', projects: ['Productos corporativos Urbay', "Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)"] },
       { id: 'sellos', label: 'Sellos', projects: ['Productos corporativos Urbay'] },
       { id: 'grabado', label: 'Grabado láser', projects: ['Productos corporativos Urbay', 'Reconocimiento — Telebachillerato Los Reyes'] },
       { id: 'placas', label: 'Placas sublimadas', projects: ['Productos corporativos Urbay'] },
-      { id: 'gafetes', label: 'Gafetes', projects: ['Productos corporativos Urbay'] }
+      { id: 'gafetes', label: 'Gafetes', projects: ['Productos corporativos Urbay'] },
+      { id: 'banners-doble', label: 'Banners doble vista', projects: ["Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)"] }
     ]
   },
   'impresion-profesional': {
@@ -582,7 +584,7 @@ const catalogConfig = {
     subtopics: [
       { id: 'lonas', label: 'Lonas', projects: ['Impresión profesional Urbay'] },
       { id: 'vinil', label: 'Vinil', projects: ['Impresión profesional Urbay', "Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
-      { id: 'microperforado', label: 'Microperforado', projects: ['Impresión profesional Urbay', "Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)"] },
+      { id: 'microperforado', label: 'Microperforado', projects: ['Impresión profesional Urbay', "Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
       { id: 'backlight', label: 'Lona backlight', projects: ['Impresión profesional Urbay'] },
       { id: 'mesh', label: 'Lona mesh', projects: ['Impresión profesional Urbay'] },
       { id: 'dtf-uv', label: 'DTF UV', projects: ['Impresión profesional Urbay'] },
