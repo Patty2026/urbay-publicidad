@@ -480,10 +480,11 @@ const catalogConfig = {
     description: 'Anuncios fabricados para destacar tu negocio de día y mantener su presencia durante la noche.',
     subtopics: [
       { id: 'acrilico-led', label: 'Acrílico con LED', projects: ['Jr Dental'] },
-      { id: 'backlight', label: 'Cajas de luz y backlight', projects: ['Cell Shop', 'Delmar Deportes', 'Florería D’Lirios Mtz.', 'Panificadora D’Panchos', 'Citrojugo', 'Mascovet Plus'] },
+      { id: 'backlight', label: 'Cajas de luz y backlight', projects: ['Cell Shop', 'Delmar Deportes', 'Florería D’Lirios Mtz.', 'Panificadora D’Panchos', 'Citrojugo', 'Mascovet Plus', "ADIDAS — Luminoso en lona canvas", "Nike — Luminoso en lona canvas"] },
       { id: 'banderas', label: 'Banderas doble vista', projects: ['Yaki Martínez', 'Salud Integral — Dra. María José Córdova Huesca', 'Minisúper Los Arcos — Corona Extra', 'Cecy CrossFit', 'Foto Estudio Omar Pescina'] },
       { id: 'interiores', label: 'Letreros interiores', projects: ['Kairos Ultraimagen', 'Villegas, Oliva & Herrera — Grupo Jurídico', 'Poder Judicial del Estado de Veracruz', 'Donas & Crepas Glotonas'] },
-      { id: 'exterior', label: 'Exteriores con estructura', projects: ["Llantera Rivas — Anuncio luminoso exterior"] }
+      { id: 'exterior', label: 'Exteriores con estructura', projects: ["Llantera Rivas — Anuncio luminoso exterior"] },
+      { id: 'canvas', label: 'Lona canvas', projects: ["ADIDAS — Luminoso en lona canvas", "Nike — Luminoso en lona canvas"] }
     ]
   },
   'letras-3d': {
@@ -569,12 +570,13 @@ const catalogConfig = {
     service: 'Productos corporativos',
     description: 'Soluciones personalizadas para empresas, negocios e instituciones que buscan reforzar su imagen y presentación profesional.',
     subtopics: [
-      { id: 'banners', label: 'Banners', projects: ['Productos corporativos Urbay', "Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)"] },
+      { id: 'banners', label: 'Banners', projects: ['Productos corporativos Urbay', "Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)", "EOS — Banners de interior", "Volkswagen — Banner de interior"] },
       { id: 'sellos', label: 'Sellos', projects: ['Productos corporativos Urbay'] },
       { id: 'grabado', label: 'Grabado láser', projects: ['Productos corporativos Urbay', 'Reconocimiento — Telebachillerato Los Reyes'] },
       { id: 'placas', label: 'Placas sublimadas', projects: ['Productos corporativos Urbay'] },
       { id: 'gafetes', label: 'Gafetes', projects: ['Productos corporativos Urbay'] },
-      { id: 'banners-doble', label: 'Banners doble vista', projects: ["Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)"] }
+      { id: 'banners-doble', label: 'Banners doble vista', projects: ["Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)"] },
+      { id: 'banners-interior', label: 'Banners de interior', projects: ["EOS — Banners de interior", "Volkswagen — Banner de interior"] }
     ]
   },
   'impresion-profesional': {
