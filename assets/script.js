@@ -584,7 +584,7 @@ const catalogConfig = {
     service: 'Impresión profesional',
     description: 'Soluciones de impresión para gran formato, rotulación y personalización de superficies y prendas.',
     subtopics: [
-      { id: 'lonas', label: 'Lonas', projects: [] },
+      { id: 'lonas', label: 'Lonas', projects: ["Lonas impresas — Busher Cocodrils","Lonas impresas — Plotter de gran formato","Lonas impresas — Ejemplo y acabados"] },
       { id: 'vinil', label: 'Vinil', projects: ["Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
       { id: 'microperforado', label: 'Microperforado', projects: ["Vinil microperforado — Detalle del material", "Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
       { id: 'backlight', label: 'Lona backlight', projects: [] },
