@@ -547,7 +547,7 @@ const catalogConfig = {
     description: 'Rotulación limpia y durable para identificar, decorar o promocionar sobre distintas superficies.',
     subtopics: [
       { id: 'cristales', label: 'Cristales y escaparates', projects: ['Andreea Bazar', 'Punto Fresco', 'Ohashi'] },
-      { id: 'vehiculos', label: 'Vehículos', projects: ['Rotulación de montacargas — Grupo Heyna', 'Rotulación de camión — Abarrotes del Centro', 'Rotulación de camioneta — Casa Vázquez'] },
+      { id: 'vehiculos', label: 'Vehículos', projects: ['Rotulación de montacargas — Grupo Heyna', 'Rotulación de camión — Abarrotes del Centro', 'Rotulación de camioneta — Casa Vázquez', 'Rotulación vehicular — Chevrolet GOMEX'] },
       { id: 'muros', label: 'Muros y puertas', projects: ['Rotulación de puerta WC — Mujeres', 'Rotulación de puerta WC — Hombres', 'Rotulación de muro — Boneless', 'Rotulación de muro — ACDelco', 'Rotulación de muro — Servicios para celulares', 'Rotulación de muro — Accesorios y recargas', 'Vinil decorativo — Marcas deportivas', 'Rotulación interior — Delmar Deportes'] },
       { id: 'otros', label: 'Otros usos', projects: ['Vinil decorativo aplicado en piso', 'Vasos personalizados con vinil', 'Vinil decorativo para globos', 'Rotulación de cajas y superficies planas', 'Planillas de vinil de corte por metro lineal — Básicos y metálicos', "Vasos de colores — Pool Party"] }
     ]
@@ -570,7 +570,7 @@ const catalogConfig = {
     subtopics: [
       { id: 'banners', label: 'Banners', projects: ['Productos corporativos Urbay'] },
       { id: 'sellos', label: 'Sellos', projects: ['Productos corporativos Urbay'] },
-      { id: 'grabado', label: 'Grabado láser', projects: ['Productos corporativos Urbay'] },
+      { id: 'grabado', label: 'Grabado láser', projects: ['Productos corporativos Urbay', 'Reconocimiento — Telebachillerato Los Reyes'] },
       { id: 'placas', label: 'Placas sublimadas', projects: ['Productos corporativos Urbay'] },
       { id: 'gafetes', label: 'Gafetes', projects: ['Productos corporativos Urbay'] }
     ]
@@ -586,7 +586,7 @@ const catalogConfig = {
       { id: 'backlight', label: 'Lona backlight', projects: ['Impresión profesional Urbay'] },
       { id: 'mesh', label: 'Lona mesh', projects: ['Impresión profesional Urbay'] },
       { id: 'dtf-uv', label: 'DTF UV', projects: ['Impresión profesional Urbay'] },
-      { id: 'dtf-textil', label: 'DTF textil', projects: ['Impresión profesional Urbay'] }
+      { id: 'dtf-textil', label: 'DTF textil', projects: ['Impresión profesional Urbay', 'Banderín escolar — Isabel Zendal', 'Banderín escolar — TEBAEV Independencia', 'Banderín de evento — Fitwoman'] }
     ]
   }
 };
