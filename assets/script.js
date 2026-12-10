@@ -589,6 +589,7 @@ const catalogConfig = {
       { id: 'microperforado', label: 'Microperforado', projects: ["Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
       { id: 'backlight', label: 'Lona backlight', projects: [] },
       { id: 'mesh', label: 'Lona mesh', projects: ["Lona mesh impresa — Detalle del material","Lona mesh impresa — Aplicación exterior"] },
+      { id: 'canvas', label: 'Lona canvas', projects: ["Lona canvas — Acabado texturizado","Lona canvas — Cuadro decorativo","Lona canvas — Lienzos impresos"] },
       { id: 'dtf-uv', label: 'DTF UV', projects: [] },
       { id: 'dtf-textil', label: 'DTF textil', projects: ['Banderín escolar — Isabel Zendal', 'Banderín escolar — TEBAEV Independencia', 'Banderín de evento — Fitwoman'] }
     ]
