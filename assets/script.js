@@ -557,10 +557,10 @@ const catalogConfig = {
     service: 'Souvenirs',
     description: 'Artículos personalizados para promocionar tu marca, celebrar eventos o crear recuerdos especiales.',
     subtopics: [
-      { id: 'textiles', label: 'Playeras y mandiles', projects: ["Gorras y mandiles — Carnicería Jero’s","Playera polo — Cell Shop","Camisa bordada — Mahindra","Playera polo — SNTE 56","Playera personalizada — Planilla Inclusión","Playera navideña personalizada","Uniforme personalizado — Depósito Mixto","Tazas y playera para cumpleaños — Ben 10","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro", "Souvenirs — Tortillería Jireh"] },
-      { id: 'gorras', label: 'Gorras', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Souvenirs Alma de Zorro", "Souvenirs — Tortillería Jireh"] },
-      { id: 'tazas', label: 'Tazas y termos', projects: ["Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Taza personalizada para mamá","Souvenirs Alma de Zorro", "Tazas personalizadas — Bautizo", "Termo rosa personalizado — Claudia", "Tazas navideñas — Carnicería Porky’s", "Vasos de cristal personalizados", "Tazas sublimadas — Diseños variados", "Souvenirs — Tortillería Jireh"] },
-      { id: 'promocionales', label: 'Llaveros y promocionales', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro", "Souvenirs — Tortillería Jireh"] }
+      { id: 'textiles', label: 'Playeras y mandiles', projects: ["Gorras y mandiles — Carnicería Jero’s","Playera polo — Cell Shop","Camisa bordada — Mahindra","Playera polo — SNTE 56","Playera personalizada — Planilla Inclusión","Playera navideña personalizada","Uniforme personalizado — Depósito Mixto","Tazas y playera para cumpleaños — Ben 10","Playeras deportivas — Body Muscle","Souvenirs — Tortillería Jireh"] },
+      { id: 'gorras', label: 'Gorras', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Souvenirs — Tortillería Jireh"] },
+      { id: 'tazas', label: 'Tazas y termos', projects: ["Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Taza personalizada para mamá","Tazas personalizadas — Bautizo", "Termo rosa personalizado — Claudia", "Tazas navideñas — Carnicería Porky’s", "Vasos de cristal personalizados", "Tazas sublimadas — Diseños variados", "Souvenirs — Tortillería Jireh"] },
+      { id: 'promocionales', label: 'Llaveros y promocionales', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Playeras deportivas — Body Muscle","Souvenirs — Tortillería Jireh"] }
     ]
   },
   'productos-corporativos': {
