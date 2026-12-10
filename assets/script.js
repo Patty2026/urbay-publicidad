@@ -471,7 +471,7 @@ const catalogConfig = {
     subtopics: [
       { id: 'logos', label: 'Creación de logotipos', projects: [] },
       { id: 'menus', label: 'Menús y cartas', projects: ['Menú El Rinconcito', 'Menú Buen Desayuno', 'Menú Citro Gambas', 'Menú Mochis'] },
-      { id: 'imagen', label: 'Imagen publicitaria', projects: ['Móvil Express — Publicidad integral', 'Cell Shop — Publicidad integral', 'Abarrotes Los Arcos — Publicidad integral'] }
+      { id: 'imagen', label: 'Imagen publicitaria', projects: ['Móvil Express — Publicidad integral', 'Cell Shop — Publicidad integral', 'Abarrotes Los Arcos — Publicidad integral', "Tecnocell — Imagen publicitaria", "Móvil Tech — Imagen publicitaria"] }
     ]
   },
   anuncios: {
@@ -514,7 +514,7 @@ const catalogConfig = {
     description: 'Sistemas visuales para orientar, informar y reforzar la identidad de cada espacio.',
     subtopics: [
       { id: 'informativa', label: 'Informativa', projects: ['Reglamento del gimnasio — Black Rose', 'Directorio de servicios odontológicos'] },
-      { id: 'direccional', label: 'Direccional', projects: ['Dirección a sanitarios (WC)', 'Plano de ruta de evacuación'] },
+      { id: 'direccional', label: 'Direccional', projects: ['Dirección a sanitarios (WC)', 'Plano de ruta de evacuación', "Salida de emergencia"] },
       { id: 'preventiva', label: 'Preventiva y seguridad', projects: ['Directorio de emergencias y seguridad — Jafrut', 'Señales de prohibición e higiene — La Espiga'] },
       { id: 'personalizada', label: 'Señalética personalizada', projects: ['Identificación industrial — Las Vegas Premium Limes'] }
     ]
@@ -533,9 +533,9 @@ const catalogConfig = {
   papeleria: {
     title: 'Papelería',
     service: 'Papelería',
-    description: 'Piezas impresas que mantienen una imagen profesional y coherente en cada contacto con tus clientes. Explora ejemplos visuales de referencia de cada producto.',
+    description: 'Piezas impresas que mantienen una imagen profesional y coherente en cada contacto con tus clientes. Explora trabajos realizados y ejemplos visuales de referencia de cada producto.',
     subtopics: [
-      { id: 'tarjetas', label: 'Tarjetas de presentación', projects: ["Tarjetas de presentación — impresas","Tarjetas de presentación — distintos acabados"] },
+      { id: 'tarjetas', label: 'Tarjetas de presentación', projects: ["Tarjetas de presentación — impresas","Tarjetas de presentación — distintos acabados", "Tarjetas de descuento — Cell Shop"] },
       { id: 'volantes', label: 'Volantes', projects: ["Volantes publicitarios — formato vertical","Volantes publicitarios — presentación impresa"] },
       { id: 'etiquetas', label: 'Etiquetas', projects: ["Etiquetas adhesivas en rollo","Etiquetas impresas para productos"] },
       { id: 'folders', label: 'Folders y membretados', projects: ["Folders corporativos personalizados","Hojas membretadas corporativas"] }
@@ -549,7 +549,7 @@ const catalogConfig = {
       { id: 'cristales', label: 'Cristales y escaparates', projects: ['Andreea Bazar', 'Punto Fresco', 'Ohashi'] },
       { id: 'vehiculos', label: 'Vehículos', projects: ['Rotulación de montacargas — Grupo Heyna', 'Rotulación de camión — Abarrotes del Centro', 'Rotulación de camioneta — Casa Vázquez'] },
       { id: 'muros', label: 'Muros y puertas', projects: ['Rotulación de puerta WC — Mujeres', 'Rotulación de puerta WC — Hombres', 'Rotulación de muro — Boneless', 'Rotulación de muro — ACDelco', 'Rotulación de muro — Servicios para celulares', 'Rotulación de muro — Accesorios y recargas', 'Vinil decorativo — Marcas deportivas', 'Rotulación interior — Delmar Deportes'] },
-      { id: 'otros', label: 'Otros usos', projects: ['Vinil decorativo aplicado en piso', 'Vasos personalizados con vinil', 'Vinil decorativo para globos', 'Rotulación de cajas y superficies planas', 'Planillas de vinil de corte por metro lineal — Básicos y metálicos'] }
+      { id: 'otros', label: 'Otros usos', projects: ['Vinil decorativo aplicado en piso', 'Vasos personalizados con vinil', 'Vinil decorativo para globos', 'Rotulación de cajas y superficies planas', 'Planillas de vinil de corte por metro lineal — Básicos y metálicos', "Vasos de colores — Pool Party"] }
     ]
   },
   souvenirs: {
@@ -557,10 +557,10 @@ const catalogConfig = {
     service: 'Souvenirs',
     description: 'Artículos personalizados para promocionar tu marca, celebrar eventos o crear recuerdos especiales.',
     subtopics: [
-      { id: 'textiles', label: 'Playeras y mandiles', projects: ["Gorras y mandiles — Carnicería Jero’s","Playera polo — Cell Shop","Camisa bordada — Mahindra","Playera polo — SNTE 56","Playera personalizada — Planilla Inclusión","Playera navideña personalizada","Uniforme personalizado — Depósito Mixto","Tazas y playera para cumpleaños — Ben 10","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro"] },
-      { id: 'gorras', label: 'Gorras', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Souvenirs Alma de Zorro"] },
-      { id: 'tazas', label: 'Tazas y termos', projects: ["Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Taza personalizada para mamá","Souvenirs Alma de Zorro"] },
-      { id: 'promocionales', label: 'Llaveros y promocionales', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro"] }
+      { id: 'textiles', label: 'Playeras y mandiles', projects: ["Gorras y mandiles — Carnicería Jero’s","Playera polo — Cell Shop","Camisa bordada — Mahindra","Playera polo — SNTE 56","Playera personalizada — Planilla Inclusión","Playera navideña personalizada","Uniforme personalizado — Depósito Mixto","Tazas y playera para cumpleaños — Ben 10","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro", "Souvenirs — Tortillería Jireh"] },
+      { id: 'gorras', label: 'Gorras', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Souvenirs Alma de Zorro", "Souvenirs — Tortillería Jireh"] },
+      { id: 'tazas', label: 'Tazas y termos', projects: ["Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Taza personalizada para mamá","Souvenirs Alma de Zorro", "Tazas personalizadas — Bautizo", "Termo rosa personalizado — Claudia", "Tazas navideñas — Carnicería Porky’s", "Vasos de cristal personalizados", "Tazas sublimadas — Diseños variados", "Souvenirs — Tortillería Jireh"] },
+      { id: 'promocionales', label: 'Llaveros y promocionales', projects: ["Gorras y mandiles — Carnicería Jero’s","Gorras bordadas — Coctelería La Carga","Tazas y playera para cumpleaños — Ben 10","Taza publicitaria — Dra. Temis Pastrana","Playeras deportivas — Body Muscle","Souvenirs Alma de Zorro", "Souvenirs — Tortillería Jireh"] }
     ]
   },
   'productos-corporativos': {
