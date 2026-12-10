@@ -120,3 +120,7 @@ La dirección anterior, `https://patty2026.github.io/urbay-publicidad`, redirige
 - Dirección: Boulevard Alfinio Flores Beltran, esquina Guillermo Prieto, Col. Melchor Ocampo, C. P. 93600, Martínez de la Torre, Veracruz, México.
 - Facebook: https://www.facebook.com/urbaypublicidad
 - Instagram: https://www.instagram.com/urbaypublicidadblicidad
+
+### Imágenes de referencia de Papelería
+
+Se incorporaron 8 ejemplos ilustrativos de Mockups Design, identificados en el catálogo como referencias y no como trabajos realizados por Urbay Publicidad. Imágenes rasterizadas WebP, sin archivos editables. Fuentes: [tarjetas](https://mockups-design.com/free-stacked-business-cards-mockup-55-x-85-mm/), [volantes](https://mockups-design.com/free-dl-flyer-mockup/), [etiquetas](https://mockups-design.com/free-square-sticker-roll-mockup/), [folders](https://mockups-design.com/free-folder-mockup-2/), [membretados](https://mockups-design.com/free-letterhead-mockup/). [Licencia](https://mockups-design.com/license/).

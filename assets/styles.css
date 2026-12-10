@@ -2504,3 +2504,12 @@ a.contact-item:focus-visible { transform: translateX(5px); border-color: rgba(14
 .portfolio-item--souvenir .portfolio-item-body { gap: .6rem; }
 .portfolio-item--souvenir .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
 .portfolio-item--souvenir .portfolio-quote { margin-top: auto; }
+
+/* Papelería: ejemplos de referencia, sin recortar productos. */
+.portfolio-item--paper-reference .portfolio-media { aspect-ratio: 4/3; background: #f4f6fb; }
+.portfolio-item--paper-reference .portfolio-media::after { content: none; }
+.portfolio-item--paper-reference .portfolio-media img[data-fit="contain"] { display: block; padding: 0; object-fit: contain; filter: none; }
+.portfolio-item--paper-reference:hover .portfolio-media img { transform: none; }
+.portfolio-item--paper-reference .portfolio-item-body { gap: .6rem; }
+.portfolio-item--paper-reference .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
+.portfolio-item--paper-reference .portfolio-quote { margin-top: auto; }

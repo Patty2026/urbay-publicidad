@@ -533,12 +533,12 @@ const catalogConfig = {
   papeleria: {
     title: 'Papelería',
     service: 'Papelería',
-    description: 'Piezas impresas que mantienen una imagen profesional y coherente en cada contacto con tus clientes.',
+    description: 'Piezas impresas que mantienen una imagen profesional y coherente en cada contacto con tus clientes. Explora ejemplos visuales de referencia de cada producto.',
     subtopics: [
-      { id: 'tarjetas', label: 'Tarjetas de presentación', projects: [] },
-      { id: 'volantes', label: 'Volantes', projects: [] },
-      { id: 'etiquetas', label: 'Etiquetas', projects: [] },
-      { id: 'folders', label: 'Folders y membretados', projects: [] }
+      { id: 'tarjetas', label: 'Tarjetas de presentación', projects: ["Tarjetas de presentación — impresas","Tarjetas de presentación — distintos acabados"] },
+      { id: 'volantes', label: 'Volantes', projects: ["Volantes publicitarios — formato vertical","Volantes publicitarios — presentación impresa"] },
+      { id: 'etiquetas', label: 'Etiquetas', projects: ["Etiquetas adhesivas en rollo","Etiquetas impresas para productos"] },
+      { id: 'folders', label: 'Folders y membretados', projects: ["Folders corporativos personalizados","Hojas membretadas corporativas"] }
     ]
   },
   vinil: {
@@ -633,7 +633,8 @@ function filterCatalog(subtopicId) {
   });
 
   if (portfolioStatus) {
-    portfolioStatus.textContent = `${visibleItems} ${visibleItems === 1 ? 'trabajo' : 'trabajos'} en ${subtopic?.label || ''}`;
+    const itemLabel = activeCatalogCategory === 'papeleria' ? (visibleItems === 1 ? 'ejemplo' : 'ejemplos') : (visibleItems === 1 ? 'trabajo' : 'trabajos');
+    portfolioStatus.textContent = `${visibleItems} ${itemLabel} en ${subtopic?.label || ''}`;
   }
   if (catalogEmpty) catalogEmpty.hidden = visibleItems > 0;
 }
