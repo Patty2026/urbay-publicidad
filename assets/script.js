@@ -575,7 +575,6 @@ const catalogConfig = {
       { id: 'grabado', label: 'Grabado láser', projects: ['Reconocimiento — Telebachillerato Los Reyes'] },
       { id: 'placas', label: 'Placas sublimadas', projects: [] },
       { id: 'gafetes', label: 'Gafetes', projects: [] },
-      { id: 'banners-doble', label: 'Banners doble vista', projects: ["Ultrasonido — Banner doble vista (frente)", "Ultrasonido — Banner doble vista (reverso)"] },
       { id: 'banners-interior', label: 'Banners de interior', projects: ["EOS — Banners de interior", "Volkswagen — Banner de interior"] }
     ]
   },
