@@ -590,7 +590,7 @@ const catalogConfig = {
       { id: 'backlight', label: 'Lona backlight', projects: ["Lona backlight translúcida","California — Lona backlight","Súper H — Lona backlight"] },
       { id: 'mesh', label: 'Lona mesh', projects: ["Lona mesh impresa — Detalle del material","Lona mesh impresa — Aplicación exterior"] },
       { id: 'canvas', label: 'Lona canvas', projects: ["Lona canvas — Acabado texturizado","Lona canvas — Cuadro decorativo","Lona canvas — Lienzos impresos"] },
-      { id: 'dtf-uv', label: 'DTF UV', projects: [] },
+      { id: 'dtf-uv', label: 'DTF UV', projects: ["DTF UV — Aplicaciones","DTF UV — Impresión de planillas"] },
       { id: 'dtf-textil', label: 'DTF textil', projects: ['Banderín escolar — Isabel Zendal', 'Banderín escolar — TEBAEV Independencia', 'Banderín de evento — Fitwoman'] }
     ]
   }
