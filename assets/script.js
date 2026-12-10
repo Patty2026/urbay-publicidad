@@ -588,7 +588,7 @@ const catalogConfig = {
       { id: 'vinil', label: 'Vinil', projects: ["Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
       { id: 'microperforado', label: 'Microperforado', projects: ["Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
       { id: 'backlight', label: 'Lona backlight', projects: [] },
-      { id: 'mesh', label: 'Lona mesh', projects: [] },
+      { id: 'mesh', label: 'Lona mesh', projects: ["Lona mesh impresa — Detalle del material","Lona mesh impresa — Aplicación exterior"] },
       { id: 'dtf-uv', label: 'DTF UV', projects: [] },
       { id: 'dtf-textil', label: 'DTF textil', projects: ['Banderín escolar — Isabel Zendal', 'Banderín escolar — TEBAEV Independencia', 'Banderín de evento — Fitwoman'] }
     ]
