@@ -584,13 +584,13 @@ const catalogConfig = {
     service: 'Impresión profesional',
     description: 'Soluciones de impresión para gran formato, rotulación y personalización de superficies y prendas.',
     subtopics: [
-      { id: 'lonas', label: 'Lonas', projects: ['Impresión profesional Urbay'] },
-      { id: 'vinil', label: 'Vinil', projects: ['Impresión profesional Urbay', "Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
-      { id: 'microperforado', label: 'Microperforado', projects: ['Impresión profesional Urbay', "Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
-      { id: 'backlight', label: 'Lona backlight', projects: ['Impresión profesional Urbay'] },
-      { id: 'mesh', label: 'Lona mesh', projects: ['Impresión profesional Urbay'] },
-      { id: 'dtf-uv', label: 'DTF UV', projects: ['Impresión profesional Urbay'] },
-      { id: 'dtf-textil', label: 'DTF textil', projects: ['Impresión profesional Urbay', 'Banderín escolar — Isabel Zendal', 'Banderín escolar — TEBAEV Independencia', 'Banderín de evento — Fitwoman'] }
+      { id: 'lonas', label: 'Lonas', projects: [] },
+      { id: 'vinil', label: 'Vinil', projects: ["Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
+      { id: 'microperforado', label: 'Microperforado', projects: ["Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
+      { id: 'backlight', label: 'Lona backlight', projects: [] },
+      { id: 'mesh', label: 'Lona mesh', projects: [] },
+      { id: 'dtf-uv', label: 'DTF UV', projects: [] },
+      { id: 'dtf-textil', label: 'DTF textil', projects: ['Banderín escolar — Isabel Zendal', 'Banderín escolar — TEBAEV Independencia', 'Banderín de evento — Fitwoman'] }
     ]
   }
 };
