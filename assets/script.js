@@ -581,8 +581,8 @@ const catalogConfig = {
     description: 'Soluciones de impresión para gran formato, rotulación y personalización de superficies y prendas.',
     subtopics: [
       { id: 'lonas', label: 'Lonas', projects: ['Impresión profesional Urbay'] },
-      { id: 'vinil', label: 'Vinil', projects: ['Impresión profesional Urbay'] },
-      { id: 'microperforado', label: 'Microperforado', projects: ['Impresión profesional Urbay'] },
+      { id: 'vinil', label: 'Vinil', projects: ['Impresión profesional Urbay', "Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
+      { id: 'microperforado', label: 'Microperforado', projects: ['Impresión profesional Urbay', "Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)"] },
       { id: 'backlight', label: 'Lona backlight', projects: ['Impresión profesional Urbay'] },
       { id: 'mesh', label: 'Lona mesh', projects: ['Impresión profesional Urbay'] },
       { id: 'dtf-uv', label: 'DTF UV', projects: ['Impresión profesional Urbay'] },
