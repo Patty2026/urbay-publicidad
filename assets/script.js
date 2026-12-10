@@ -587,7 +587,7 @@ const catalogConfig = {
       { id: 'lonas', label: 'Lonas', projects: ["Lonas impresas — Busher Cocodrils","Lonas impresas — Plotter de gran formato","Lonas impresas — Ejemplo y acabados"] },
       { id: 'vinil', label: 'Vinil', projects: ["Plotter de impresión — Señalética", "Aparador Buen Fin — Vinil impreso", "ACDelco — Vinil impreso"] },
       { id: 'microperforado', label: 'Microperforado', projects: ["Vinil microperforado — Detalle del material", "Delmar Deportes — Microperforado exterior", "Delmar Brooklyn — Microperforado (vista 1)", "Delmar Brooklyn — Microperforado (vista 2)", "Jusi — Vinil microperforado"] },
-      { id: 'backlight', label: 'Lona backlight', projects: [] },
+      { id: 'backlight', label: 'Lona backlight', projects: ["Lona backlight translúcida","California — Lona backlight","Súper H — Lona backlight"] },
       { id: 'mesh', label: 'Lona mesh', projects: ["Lona mesh impresa — Detalle del material","Lona mesh impresa — Aplicación exterior"] },
       { id: 'canvas', label: 'Lona canvas', projects: ["Lona canvas — Acabado texturizado","Lona canvas — Cuadro decorativo","Lona canvas — Lienzos impresos"] },
       { id: 'dtf-uv', label: 'DTF UV', projects: [] },
