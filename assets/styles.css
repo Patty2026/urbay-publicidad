@@ -2525,18 +2525,3 @@ a.contact-item:focus-visible { transform: translateX(5px); border-color: rgba(14
 .portfolio-item--new-photo .portfolio-item-body h3 { font-size: 1.08rem; margin: 0; }
 .portfolio-item--new-photo .portfolio-quote { margin-top: auto; }
 
-/* El logotipo oficial se mantiene como archivo independiente, sin redibujarlo. */
-.service-original-brand {
-  position: absolute;
-  z-index: 2;
-  top: 1.15rem;
-  right: 1.25rem;
-  width: clamp(112px, 24%, 190px);
-  padding: .55rem .65rem;
-  border-radius: 12px;
-  background: rgba(7, 19, 47, .9);
-  box-shadow: 0 4px 18px rgba(3, 9, 35, .18);
-}
-.service-original-brand img { display: block; width: 100%; height: auto; }
-.service-print .service-original-brand { left: 1.25rem; right: auto; width: clamp(134px, 34%, 250px); }
-.service-print .service-image > span { left: auto; right: 1.25rem; }
